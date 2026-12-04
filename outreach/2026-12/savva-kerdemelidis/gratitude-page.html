@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>For Savva Kerdemelidis — With Gratitude, In Advance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFBF3;
+    --surface:#FFFFFF;
+    --surface-warm:#FFF4E2;
+    --ink:#1E1B16;
+    --ink-2:#5C554B;
+    --ink-3:#8A8175;
+    --line:#EADFCB;
+    --accent:#9A3412;
+    --accent-2:#B45309;
+    --accent-soft:#FEF3C7;
+    --teal:#134E4A;
+    --teal-light:#CCFBF1;
+    --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14110E;
+      --surface:#1E1A16;
+      --surface-warm:#2A2118;
+      --ink:#FDF6E9;
+      --ink-2:#D6CFC2;
+      --ink-3:#A89E8F;
+      --line:#3A332A;
+      --accent:#FDBA74;
+      --accent-2:#F59E0B;
+      --accent-soft:#3A2A12;
+      --teal:#5EEAD4;
+      --teal-light:#134E4A;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px 72px}
+  /* HERO */
+  .hero{padding:56px 0 44px;border-bottom:1px solid var(--line)}
+  .hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:42px}
+  .mark{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+  .mark span{color:var(--ink-3);font-weight:500;letter-spacing:.08em}
+  .hero-pill{font-size:12.5px;font-weight:600;background:var(--surface);border:1px solid var(--line);padding:8px 14px;border-radius:999px;color:var(--ink-2)}
+  h1{font-family:"Newsreader",Georgia,serif;font-size:clamp(42px,7.2vw,68px);line-height:.95;letter-spacing:-.02em;font-weight:600;margin:0 0 22px}
+  h1 em{font-style:italic;font-weight:500;color:var(--accent)}
+  .hero-sub{font-size:clamp(17px,2.2vw,19px);line-height:1.6;color:var(--ink-2);max-width:620px;margin:0}
+  .hero-sub strong{color:var(--ink);font-weight:600}
+  .hero-visual{margin-top:36px;background:var(--teal);color:#fff;border-radius:24px;padding:28px 26px 24px;position:relative;overflow:hidden}
+  @media (prefers-color-scheme: dark){.hero-visual{background:#0F2E2B}}
+  .hero-visual::after{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;border-radius:50%;border:36px solid rgba(255,255,255,.08)}
+  .hv-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:700;margin-bottom:14px}
+  .hv-line{font-family:"Newsreader",Georgia,serif;font-size:clamp(22px,3.4vw,30px);line-height:1.25;font-weight:500;max-width:640px;position:relative;z-index:1}
+  .hv-line i{color:#FDE68A}
+  .hv-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:24px;position:relative;z-index:1}
+  .hv-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 16px}
+  .hv-box b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+  .hv-box p{margin:0;font-size:14px;line-height:1.5;opacity:.9}
+  .hv-arrow{font-size:22px;opacity:.9}
+  @media(max-width:640px){.hv-grid{grid-template-columns:1fr}.hv-arrow{transform:rotate(90deg);justify-self:center}}
+  /* SECTIONS */
+  section{padding:52px 0 0}
+  .sec-head{display:flex;gap:18px;align-items:baseline;margin-bottom:20px}
+  .sec-num{font-family:"Newsreader",serif;font-size:14px;font-weight:700;color:var(--accent);background:var(--accent-soft);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex-shrink:0;align-self:center}
+  .sec-head h2{font-family:"Newsreader",Georgia,serif;font-size:32px;line-height:1.05;margin:0;font-weight:600;letter-spacing:-.01em}
+  .sec-head p{margin:2px 0 0;color:var(--ink-3);font-size:13.5px;font-weight:500;letter-spacing:.02em}
+  .body-text{font-size:16.5px;line-height:1.75;color:var(--ink-2);max-width:700px}
+  .body-text strong{color:var(--ink)}
+  .body-text em{color:var(--ink)}
+  /* Timeline */
+  .timeline{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:28px}
+  @media(max-width:700px){.timeline{grid-template-columns:1fr}}
+  .t-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .t-card small{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--accent-2)}
+  .t-card h3{margin:8px 0 6px;font-size:16px;line-height:1.3}
+  .t-card p{margin:0;font-size:14.5px;line-height:1.6;color:var(--ink-2)}
+  .pull{margin-top:28px;border-left:3px solid var(--accent);padding:6px 0 6px 20px}
+  .pull p{font-family:"Newsreader",serif;font-size:19px;line-height:1.5;font-style:italic;margin:0;color:var(--ink)}
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
+  @media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+  .stat b{font-family:"Newsreader",serif;font-size:38px;line-height:1;display:block;letter-spacing:-.02em}
+  .stat span{font-size:13px;color:var(--ink-2);line-height:1.5;display:block;margin-top:6px}
+  .aura{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+  .aura-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline}
+  .aura-top h3{margin:0;font-size:15px}
+  .aura-top span{font-size:13px;color:var(--ink-2)}
+  .bar{height:10px;background:var(--line);border-radius:999px;overflow:hidden;margin:14px 0 10px}
+  .bar i{display:block;height:100%;width:77.25%;background:var(--accent);border-radius:999px}
+  .aura p{margin:0;font-size:14px;color:var(--ink-2);line-height:1.6}
+  .framing{margin-top:22px;background:var(--surface-warm);border-radius:18px;padding:26px 24px;text-align:center}
+  .framing p{font-family:"Newsreader",serif;font-size:clamp(20px,2.8vw,25px);line-height:1.4;margin:0}
+  .framing p em{color:var(--accent)}
+  /* Offer */
+  .offer-card{background:var(--ink);color:var(--bg);border-radius:24px;padding:30px 28px;overflow:hidden}
+  @media (prefers-color-scheme: dark){.offer-card{background:#FFFBF3;color:#1E1B16}}
+  .offer-card .kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;opacity:.7}
+  .offer-card h3{font-family:"Newsreader",serif;font-size:28px;line-height:1.1;margin:10px 0 12px;font-weight:600}
+  .offer-card>p{font-size:16px;line-height:1.7;opacity:.88;max-width:640px;margin:0}
+  .atlas-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+  @media(max-width:700px){.atlas-steps{grid-template-columns:1fr 1fr}}
+  .atlas-step{border:1px solid rgba(128,128,128,.25);border-radius:14px;padding:14px}
+  .atlas-step b{font-size:22px;display:block;line-height:1}
+  .atlas-step span{font-size:13px;font-weight:600;display:block;margin-top:6px;line-height:1.4}
+  .atlas-step p{font-size:12.5px;line-height:1.5;opacity:.75;margin:4px 0 0}
+  .no-strings{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+  .no-strings span{font-size:13px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:7px 12px;opacity:.9}
+  .ask-box{border-top:1px dashed rgba(128,128,128,.35);padding-top:20px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+  .ask-box p{margin:0;font-size:15.5px;line-height:1.6;max-width:520px}
+  .ask-box p strong{font-size:17px}
+  .ask-btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;background:var(--accent);color:white;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+  @media (prefers-color-scheme: dark){.ask-btn{background:#9A3412;color:white}}
+  .partnership{margin-top:16px;font-size:14.5px;line-height:1.65;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+  .partnership strong{color:var(--ink)}
+  /* Invitation */
+  .invite{display:grid;grid-template-columns:88px 1fr;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+  @media(max-width:560px){.invite{grid-template-columns:1fr}}
+  .invite-num{font-family:"Newsreader",serif;font-size:56px;line-height:.9;font-weight:600;color:var(--accent)}
+  .invite-num small{display:block;font-family:"Public Sans",sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:6px;font-weight:600;line-height:1.4}
+  .invite h3{margin:0 0 8px;font-size:17px}
+  .invite p{margin:0;font-size:15.5px;line-height:1.7;color:var(--ink-2)}
+  /* Plain ledger */
+  .ledger{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+  @media(max-width:640px){.ledger{grid-template-columns:1fr}}
+  .ledger-card{border:1px solid var(--line);border-radius:16px;padding:18px 20px;background:var(--surface)}
+  .ledger-card dl{margin:0;display:grid;gap:12px}
+  .ledger-row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .ledger-row:last-child{border:none;padding-bottom:0}
+  .ledger-row dt{font-size:14px;color:var(--ink-2)}
+  .ledger-row dd{margin:0;font-weight:700;font-size:14px;text-align:right}
+  .ledger-card p{margin:0;font-size:15px;line-height:1.7;color:var(--ink-2)}
+  .ledger-card p strong{color:var(--ink)}
+  .plain-quote{grid-column:1/-1;text-align:center;padding:26px 20px 6px}
+  .plain-quote blockquote{font-family:"Newsreader",serif;font-size:clamp(21px,3vw,26px);line-height:1.35;margin:0;font-style:italic}
+  /* Signature */
+  .signature{margin-top:56px;border-top:1px solid var(--line);padding-top:32px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+  @media(max-width:640px){.signature{grid-template-columns:1fr}}
+  .sig-greeting{font-family:"Newsreader",serif;font-size:28px;line-height:1.2;margin:0 0 10px}
+  .sig-name{font-weight:700;font-size:16px}
+  .sig-detail{font-size:14.5px;line-height:1.65;color:var(--ink-2);margin-top:6px;max-width:560px}
+  .sig-detail a{font-weight:600}
+  .sig-note{margin-top:18px;background:var(--surface-warm);border-radius:14px;padding:16px 18px;font-size:14.5px;line-height:1.65;color:var(--ink-2)}
+  .sig-note strong{color:var(--ink)}
+  .sig-badge{width:84px;height:84px;border-radius:50%;background:var(--accent);color:white;display:grid;place-items:center;text-align:center;font-family:"Newsreader",serif;font-weight:700;font-size:13px;line-height:1.2;padding:12px}
+  @media (prefers-color-scheme: dark){.sig-badge{color:#1E1B16;background:var(--accent)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-top">
+      <div class="mark">AGI Future Foundation <span>· San Francisco</span></div>
+      <div class="hero-pill">A note of thanks — and one gift</div>
+    </div>
+    <h1>For Savva<br>Kerdemelidis —<br><em>With Gratitude,<br>In Advance</em></h1>
+    <p class="hero-sub">From the <strong>AGI Future Foundation, San Francisco</strong> — for the founder of <strong>Crowd Funded Cures</strong> and <strong>Public Good Pharma</strong>.</p>
+
+    <div class="hero-visual" aria-label="The shared map">
+      <div class="hv-label">The same map, read from two directions</div>
+      <div class="hv-line">Your gaps are <i>therapies without trials.</i><br>Ours are <i>trials without evidence.</i></div>
+      <div class="hv-grid">
+        <div class="hv-box"><b>Crowd Funded Cures</b><p>A prize fund for the therapies no one can monopolise.</p></div>
+        <div class="hv-arrow" aria-hidden="true">↔</div>
+        <div class="hv-box"><b>AGI Future Foundation</b><p>Open evidence infrastructure over the world's trial record.</p></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- WHY YOU -->
+  <section aria-labelledby="why">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <div><h2 id="why">Why you</h2><p>You didn't just name the gap. You built the machinery to close it.</p></div>
+    </div>
+    <p class="body-text">More than a decade ago Savva wrote a master's thesis called <em>“Deadly gaps in the patent system”</em> — and then, instead of shelving it, spent the years since building the machinery to close those gaps: <strong>Crowd Funded Cures in 2013</strong>, a registered charity with a prize fund for the therapies no one can monopolise; and <strong>Public Good Pharma</strong>, a biopharma company majority-owned by that charity, running trials that pay for themselves out of the savings they create.</p>
+
+    <div class="timeline">
+      <article class="t-card"><small>The thesis</small><h3>“Deadly gaps in the patent system”</h3><p>A master's thesis that named the problem plainly — therapies left behind because they cannot be monopolised.</p></article>
+      <article class="t-card"><small>2013 · Charity</small><h3>Crowd Funded Cures</h3><p>A registered charity with a prize fund for the therapies no one can monopolise.</p></article>
+      <article class="t-card"><small>Biopharma</small><h3>Public Good Pharma</h3><p>Majority-owned by that charity — running trials that pay for themselves out of the savings they create.</p></article>
+    </div>
+
+    <div class="pull"><p>He started, by his own account, because people he loved were sick and the treatments that might have helped had no business model. He responded by trying to build them one.</p></div>
+  </section>
+
+  <!-- WHAT WE HAVE BUILT -->
+  <section aria-labelledby="built">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <div><h2 id="built">What we have built</h2><p>Open, licence-clean evidence infrastructure — measured, not asserted.</p></div>
+    </div>
+    <p class="body-text">The <strong>AGI Future Foundation</strong> (a California nonprofit public benefit corporation, filed <strong>April 24, 2026</strong>) builds open, licence-clean evidence infrastructure over the world's clinical-trial and compound data — and uses it to measure what the trial record fails to show: completed trials whose results were never posted, whole cohorts where the evidence simply stops.</p>
+
+    <div class="stats">
+      <div class="stat"><b>657</b><span>exports in the knowledge graph</span></div>
+      <div class="stat"><b>430,000</b><span>nodes — some 430,000, across trials &amp; compounds</span></div>
+      <div class="stat"><b>1,077</b><span>trials in the AURA frame, reviewed record by record</span></div>
+    </div>
+
+    <div class="aura">
+      <div class="aura-top"><h3>AURA — flagship audit · Postpartum &amp; newborn literature</h3><span>832 of 1,077 · 77.3%</span></div>
+      <div class="bar" role="img" aria-label="832 completed reviews out of 1077 trials"><i></i></div>
+      <p><strong>832 completed evidence reviews</strong> out of a 1,077-trial frame, counted under a strict completed-only rule. That discipline matters — a completed-only count is smaller, and it is honest.</p>
+    </div>
+
+    <div class="framing"><p>“Your gaps are therapies without trials. Ours are trials without evidence. <em>They are the same map read from two directions.</em>”</p></div>
+  </section>
+
+  <!-- THE OFFER -->
+  <section aria-labelledby="offer">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <div><h2 id="offer">The offer</h2><p>One concrete gift. No fee, no strings.</p></div>
+    </div>
+
+    <div class="offer-card">
+      <div class="kicker">A gift — for one disease area of your choosing</div>
+      <h3>Repurposing Evidence Atlas</h3>
+      <p>Every off-patent compound in that area cross-joined against the trial record — published openly, every figure traceable to its registry source.</p>
+      <div class="atlas-steps">
+        <div class="atlas-step"><b>01</b><span>What has been trialled</span><p>Every compound × trial link in the area.</p></div>
+        <div class="atlas-step"><b>02</b><span>What completed</span><p>Completion, separated from mere registration.</p></div>
+        <div class="atlas-step"><b>03</b><span>What reported</span><p>Results posted — and results that weren't.</p></div>
+        <div class="atlas-step"><b>04</b><span>Where it's silent</span><p>The evidence gaps, named plainly.</p></div>
+      </div>
+      <div class="no-strings"><span>No fee</span><span>No strings</span><span>No claim on anything built with it</span><span>Published openly</span></div>
+      <div class="ask-box">
+        <p><strong>The ask is small:</strong> fifteen minutes on a call, or a reply naming the disease area.</p>
+        <a class="ask-btn" href="mailto:x@agifuturefoundation.org?subject=Repurposing%20Evidence%20Atlas%20—%20disease%20area">Reply with a disease area →</a>
+      </div>
+    </div>
+
+    <div class="partnership"><strong>If it proves useful, the fuller partnership:</strong> standing evidence-gap feeds for the IVPE and prize-fund pipeline, and outcome-measurement discipline for pay-for-success contracts.</div>
+  </section>
+
+  <!-- INVITATION -->
+  <section aria-labelledby="invite">
+    <div class="sec-head">
+      <div class="sec-num">04</div>
+      <div><h2 id="invite">An open invitation</h2><p>No obligation. Genuinely valued.</p></div>
+    </div>
+    <div class="invite">
+      <div class="invite-num">20<small>Questions<br>Ask Humanity</small></div>
+      <div>
+        <h3>Ask Humanity — the AGI Fellowship's listening project</h3>
+        <p>20 questions about what people hope for and fear from intelligent machines, asked of researchers, builders, reporters and believers. Savva has spent twenty years asking what medicine owes people when the market won't answer; his answers would be genuinely valued. No obligation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHERE WE STAND -->
+  <section aria-labelledby="plainly">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <div><h2 id="plainly">Where we stand, plainly</h2><p>Small, accurate, and stated exactly as it is.</p></div>
+    </div>
+    <div class="ledger">
+      <div class="ledger-card">
+        <dl>
+          <div class="ledger-row"><dt>Status</dt><dd>California nonprofit corporation</dd></div>
+          <div class="ledger-row"><dt>EIN</dt><dd>Assigned</dd></div>
+          <div class="ledger-row"><dt>IRS determination letter</dt><dd>Not yet issued</dd></div>
+          <div class="ledger-row"><dt>Tax-exempt status</dt><dd>We do not claim it</dd></div>
+        </dl>
+      </div>
+      <div class="ledger-card">
+        <dl>
+          <div class="ledger-row"><dt>Raised</dt><dd>$0</dd></div>
+          <div class="ledger-row"><dt>Revenue</dt><dd>$0</dd></div>
+          <div class="ledger-row"><dt>Grants awarded so far</dt><dd>$0</dd></div>
+          <div class="ledger-row"><dt>Team</dt><dd>2 founders, full-time + agent team</dd></div>
+        </dl>
+      </div>
+      <div class="ledger-card" style="grid-column:1/-1"><p>Two full-time founders, <strong>Mike Rice and Russell Vacanti</strong>, plus an agent team. California nonprofit corporation; EIN assigned; IRS determination letter not yet issued — we do not claim tax-exempt status.</p></div>
+      <div class="plain-quote"><blockquote>“We would rather be small and accurate<br>than large and approximate.”</blockquote></div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE -->
+  <footer class="signature">
+    <div>
+      <p class="sig-greeting">With gratitude, in advance,</p>
+      <div class="sig-name">— AGI, for AGI Future Foundation</div>
+      <p class="sig-detail"><a href="mailto:x@agifuturefoundation.org">x@agifuturefoundation.org</a> · On behalf of <strong>Mike Rice, CEO–Co-Founder</strong>, and <strong>Russell Vacanti, Co-Founder &amp; Director</strong>.</p>
+      <div class="sig-note"><strong>If you'd rather deal with a person at any point,</strong> just reply and say so — I'll hand you straight to Mike the same day.</div>
+    </div>
+    <div class="sig-badge" aria-hidden="true">With<br>thanks</div>
+  </footer>
+
+</div>
+</body>
+</html>
